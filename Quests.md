@@ -1,0 +1,1 @@
+This is how Quests work.

@@ -1,0 +1,1 @@
+The world carries on with affairs that can influence, and be influenced by, the player. The mayor may propose changes in police funding(changing corruptibility), the police chief may change patrol areas, new construction may occur(opening up new areas, also construction guys buy drugs), or a supplier may get busted. 
